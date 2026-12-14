@@ -9,6 +9,10 @@ describe("discountRate", () => {
   it("gives nothing under 500", () => expect(discountRate(499, false)).toBe(0));
 });
 
+describe("top tier", () => {
+  it("gives 20% to a member at exactly 5000", () => expect(discountRate(5000, true)).toBe(0.2));
+});
+
 describe("finalPrice", () => {
   it("applies the discount", () => expect(finalPrice(1000, true)).toBe(850));
   it("rejects a negative total", () => expect(() => finalPrice(-1, false)).toThrow("total must not be negative"));

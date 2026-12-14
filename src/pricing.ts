@@ -1,4 +1,7 @@
 export function discountRate(total: number, isMember: boolean): number {
+  if (total >= 5000 && isMember) {
+    return 0.2;
+  }
   if (total >= 1000 && isMember) {
     return 0.15;
   }
