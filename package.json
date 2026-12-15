@@ -3,11 +3,22 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": { "test": "vitest run" },
-  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "devDependencies": {
     "@vitest/coverage-v8": "2.0.0",
     "typescript": "5.7.3",
     "vitest": "2.0.0"
+  },
+  "dependencies": {
+    "axios": "0.21.0",
+    "cookie": "0.6.0",
+    "lodash": "4.17.15",
+    "minimist": "1.2.0",
+    "node-fetch": "2.6.0"
   }
 }
